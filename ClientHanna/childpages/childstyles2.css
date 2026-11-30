@@ -1,5 +1,6 @@
 body{
     background-color: #f7f4ee;
+        font-family: "DM Serif Text", serif;
 }
 #new_content{
     display: grid;
