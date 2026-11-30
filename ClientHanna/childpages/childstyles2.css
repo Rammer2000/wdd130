@@ -1,0 +1,25 @@
+body{
+    background-color: #f7f4ee;
+}
+#new_content{
+    display: grid;
+    grid-template-columns: 1fr 10px 1fr;
+    border: black solid 5px;
+    background-color: #6B7044;
+}
+#image{
+    width: 100%;
+    grid-column: 0/1;
+}
+#image img{
+    width: 100%;
+}
+#notimage{
+    grid-column: 3/4;
+    text-align: center;
+    width: 100%;
+}
+#title{
+    text-align: center;
+    border: 10px black solid;
+}

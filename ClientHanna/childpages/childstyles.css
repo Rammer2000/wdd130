@@ -1,0 +1,14 @@
+body{
+    background-color: #f7f4ee;
+    font-family: "DM Serif Text", serif;
+}
+#new_content{
+    border: black solid 5px;
+    background-color: #6B7044;
+    text-align: center;
+    align-self: center;
+}
+#title{
+    text-align: center;
+    border: 10px black solid;
+}
