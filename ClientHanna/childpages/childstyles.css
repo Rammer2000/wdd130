@@ -12,3 +12,6 @@ body{
     text-align: center;
     border: 10px black solid;
 }
+nav a{
+    border: 3px solid black
+}

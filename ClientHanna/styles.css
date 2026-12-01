@@ -21,7 +21,8 @@ nav{
     text-align: center;
 }
 #content{
-    background-color: #6B7044
+    background-color: #6B7044;
+    padding-bottom: 50px;
 }
 #smaller_pictures_group img{
     text-align: center;
@@ -60,4 +61,7 @@ nav{
 #las_tect{
     grid-column: 3/4;
     background-color: #a0a967;
+}
+nav a{
+    border: 3px solid black
 }
